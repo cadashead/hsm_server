@@ -1,0 +1,217 @@
+2026-04-30 09:11:23,126 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-04-30 09:11:23,128 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-04-30 09:12:38,733 [INFO] Connected: ('192.168.88.152', 44970)  [no client cert]
+2026-04-30 09:13:13,363 [INFO] Connected: ('192.168.88.152', 44978)  [no client cert]
+2026-04-30 09:20:50,894 [INFO] Disconnected: ('192.168.88.152', 44978)
+2026-04-30 09:20:50,895 [INFO] Disconnected: ('192.168.88.152', 44970)
+2026-04-30 09:28:07,042 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-04-30 09:28:07,044 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-04-30 13:40:37,895 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-04-30 13:40:37,897 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-04-30 13:40:51,480 [INFO] Connected: ('192.168.88.152', 45924)  [no client cert]
+2026-04-30 13:44:00,900 [INFO] Disconnected: ('192.168.88.152', 45924)
+2026-05-04 07:55:11,636 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-05-04 07:55:11,639 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-05-04 07:55:41,625 [INFO] Connected: ('192.168.88.151', 34064)  [no client cert]
+2026-05-04 07:56:45,256 [INFO] Disconnected: ('192.168.88.151', 34064)
+2026-05-04 09:02:53,960 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-05-04 09:02:53,963 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-05-04 09:03:10,434 [INFO] Connected: ('192.168.88.151', 34470)  [no client cert]
+2026-05-04 09:05:47,210 [INFO] Disconnected: ('192.168.88.151', 34470)
+2026-05-04 09:19:12,876 [INFO] Connected: ('192.168.88.151', 34568)  [no client cert]
+2026-05-04 09:21:44,395 [INFO] Disconnected: ('192.168.88.151', 34568)
+2026-05-04 10:52:10,253 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-05-04 10:52:10,255 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-05-04 10:52:17,293 [INFO] Connected: ('192.168.88.151', 35132)  [no client cert]
+2026-05-04 10:54:13,628 [INFO] Disconnected: ('192.168.88.151', 35132)
+2026-05-04 12:33:27,698 [INFO] Connected: ('192.168.88.151', 35742)  [no client cert]
+2026-05-04 12:34:26,379 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-05-04 12:34:26,380 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-05-04 12:34:39,993 [INFO] Connected: ('192.168.88.151', 35756)  [no client cert]
+2026-05-04 12:36:05,158 [INFO] Disconnected: ('192.168.88.151', 35756)
+2026-05-04 13:46:51,676 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-05-04 13:46:51,679 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-05-04 13:52:45,726 [INFO] Connected: ('192.168.88.151', 36228)  [no client cert]
+2026-05-04 13:53:17,235 [INFO] Disconnected: ('192.168.88.151', 36228)
+2026-05-04 13:54:14,076 [INFO] Connected: ('192.168.88.151', 36236)  [no client cert]
+2026-05-04 13:54:53,075 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-05-04 13:54:53,077 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-05-05 07:30:42,016 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-05-05 07:30:42,018 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-05-05 07:30:46,970 [INFO] Connected: ('192.168.88.150', 39852)  [no client cert]
+2026-05-05 07:36:12,029 [INFO] Disconnected: ('192.168.88.150', 39852)
+2026-05-05 08:12:14,271 [INFO] Connected: ('192.168.88.150', 40102)  [no client cert]
+2026-05-05 08:13:22,826 [INFO] Disconnected: ('192.168.88.150', 40102)
+2026-05-05 08:32:25,234 [INFO] Connected: ('192.168.88.150', 40230)  [no client cert]
+2026-05-05 08:32:58,789 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-05-05 08:32:58,790 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-05-05 08:33:51,698 [INFO] Connected: ('192.168.88.150', 40244)  [no client cert]
+2026-05-05 08:34:12,416 [INFO] Disconnected: ('192.168.88.150', 40244)
+2026-05-05 08:34:48,998 [INFO] Connected: ('192.168.88.150', 40252)  [no client cert]
+2026-05-05 08:35:20,147 [INFO] Disconnected: ('192.168.88.150', 40252)
+2026-05-05 12:46:41,715 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-05-05 12:46:41,717 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-05-05 12:48:40,513 [INFO] Connected: ('192.168.88.150', 41772)  [no client cert]
+2026-05-05 13:17:58,373 [INFO] Disconnected: ('192.168.88.150', 41772)
+2026-05-05 15:53:56,487 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-05-05 15:53:56,489 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-05-05 15:54:01,597 [INFO] Connected: ('192.168.88.150', 42612)  [no client cert]
+2026-05-05 15:54:03,153 [INFO] Connected: ('192.168.88.150', 42614)  [no client cert]
+2026-05-05 16:03:50,007 [INFO] Connected: ('192.168.88.150', 42676)  [no client cert]
+2026-05-05 16:03:59,314 [INFO] Connected: ('192.168.88.150', 42678)  [no client cert]
+2026-05-05 16:08:43,823 [INFO] Connected: ('192.168.88.150', 42710)  [no client cert]
+2026-05-05 16:18:06,042 [INFO] Disconnected: ('192.168.88.150', 42612)
+2026-05-05 16:18:06,043 [INFO] Disconnected: ('192.168.88.150', 42710)
+2026-05-05 16:18:06,043 [INFO] Disconnected: ('192.168.88.150', 42614)
+2026-05-05 16:18:06,043 [INFO] Disconnected: ('192.168.88.150', 42676)
+2026-05-05 16:18:06,043 [INFO] Disconnected: ('192.168.88.150', 42678)
+2026-05-05 16:26:49,919 [INFO] Server shutting down...
+2026-05-06 07:46:38,297 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-05-06 07:46:38,299 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-05-06 07:46:48,957 [INFO] Connected: ('192.168.88.149', 55766)  [no client cert]
+2026-05-06 07:50:54,656 [INFO] Disconnected: ('192.168.88.149', 55766)
+2026-05-06 08:21:34,822 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-05-06 08:21:34,826 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-05-06 08:21:45,119 [INFO] Connected: ('192.168.88.149', 55984)  [no client cert]
+2026-05-06 08:22:46,952 [INFO] Disconnected: ('192.168.88.149', 55984)
+2026-05-06 08:31:04,906 [INFO] Connected: ('192.168.88.149', 56042)  [no client cert]
+2026-05-06 08:41:38,487 [INFO] Disconnected: ('192.168.88.149', 56042)
+2026-05-06 09:10:02,068 [INFO] Connected: ('192.168.88.149', 56282)  [no client cert]
+2026-05-06 09:11:06,431 [INFO] Disconnected: ('192.168.88.149', 56282)
+2026-05-06 09:11:39,300 [INFO] Connected: ('192.168.88.149', 56296)  [no client cert]
+2026-05-06 09:11:54,168 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-05-06 09:11:54,170 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-05-06 11:55:07,266 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-05-06 11:55:07,268 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-05-06 11:55:22,180 [INFO] Connected: ('192.168.88.149', 57324)  [no client cert]
+2026-05-06 11:55:38,002 [INFO] REQ [('192.168.88.149', 57324)] cmd=perso_start
+2026-05-06 11:55:38,006 [INFO] PersonalizationSession uid=0480556A60209000 derived_key=4862D7A6731C2BBC1D20945BE62FBEC4
+2026-05-06 11:55:38,006 [INFO] Step 1: SelectApp(000000)
+2026-05-06 11:55:38,007 [INFO] Perso started: uid=0480556A60209000 sid=bdaeca9d first_apdu=905A000003000000
+2026-05-06 11:55:38,007 [INFO] RSP [('192.168.88.149', 57324)] status=ok
+2026-05-06 11:55:38,734 [INFO] REQ [('192.168.88.149', 57324)] cmd=perso_step
+2026-05-06 11:55:38,735 [INFO] Step 2: AuthEV2First(PICC,key=0)
+2026-05-06 11:55:39,277 [INFO] RSP [('192.168.88.149', 57324)] status=ok
+2026-05-06 11:55:39,559 [INFO] REQ [('192.168.88.149', 57324)] cmd=perso_step
+2026-05-06 11:55:39,560 [INFO] Step 3: AdditionalFrame(PICC)
+2026-05-06 11:55:39,560 [ERROR] Personalization error at step 3: AuthStep1 response invalid: 9100
+2026-05-06 11:55:39,560 [INFO] RSP [('192.168.88.149', 57324)] status=error
+2026-05-06 11:56:12,351 [INFO] Disconnected: ('192.168.88.149', 57324)
+2026-05-06 12:34:00,433 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-05-06 12:34:00,435 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-05-06 12:34:27,869 [INFO] Connected: ('192.168.88.149', 57564)  [no client cert]
+2026-05-06 12:34:44,193 [INFO] REQ [('192.168.88.149', 57564)] cmd=perso_start
+2026-05-06 12:34:44,196 [INFO] PersonalizationSession uid=0480556A60209000 derived_key=4862D7A6731C2BBC1D20945BE62FBEC4
+2026-05-06 12:34:44,196 [INFO] Step 1: SelectApp(000000)
+2026-05-06 12:34:44,197 [INFO] Perso started: uid=0480556A60209000 sid=da979c7c first_apdu=905A000003000000
+2026-05-06 12:34:44,197 [INFO] RSP [('192.168.88.149', 57564)] status=ok
+2026-05-06 12:34:44,911 [INFO] REQ [('192.168.88.149', 57564)] cmd=perso_step
+2026-05-06 12:34:44,911 [INFO] Step 2: AuthEV2First(PICC,key=0)
+2026-05-06 12:34:45,012 [INFO] RSP [('192.168.88.149', 57564)] status=ok
+2026-05-06 12:34:45,174 [INFO] REQ [('192.168.88.149', 57564)] cmd=perso_step
+2026-05-06 12:34:45,175 [INFO] Step 3: AdditionalFrame(PICC)
+2026-05-06 12:34:45,175 [ERROR] Personalization error at step 3: AuthStep1 response invalid: 9100
+2026-05-06 12:34:45,175 [INFO] RSP [('192.168.88.149', 57564)] status=error
+2026-05-06 12:34:55,689 [INFO] Disconnected: ('192.168.88.149', 57564)
+2026-05-06 14:02:58,738 [INFO] Connected: ('192.168.88.149', 58114)  [no client cert]
+2026-05-08 08:06:52,920 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-05-08 08:06:52,923 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-05-08 08:09:51,949 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-05-08 08:09:51,951 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-05-08 08:09:58,650 [INFO] Connected: ('192.168.88.209', 41628)  [no client cert]
+2026-05-08 08:10:16,002 [INFO] REQ [('192.168.88.209', 41628)] cmd=perso_start
+2026-05-08 08:10:16,006 [INFO] PersonalizationSession uid=04A3A16A60209000 derived_key=FEC2451B4CC1CBF16944F4C46E45EAE7
+2026-05-08 08:10:16,007 [INFO] Step 1: SelectApp(000000)
+2026-05-08 08:10:16,007 [INFO] Perso started: uid=04A3A16A60209000 sid=822b141d first_apdu=905A000003000000
+2026-05-08 08:10:16,007 [INFO] RSP [('192.168.88.209', 41628)] status=ok
+2026-05-08 08:10:16,756 [INFO] REQ [('192.168.88.209', 41628)] cmd=perso_step
+2026-05-08 08:10:16,756 [INFO] Step 2: AuthEV2First(PICC,key=0)
+2026-05-08 08:10:17,715 [INFO] RSP [('192.168.88.209', 41628)] status=ok
+2026-05-08 08:10:17,987 [INFO] REQ [('192.168.88.209', 41628)] cmd=perso_step
+2026-05-08 08:10:17,994 [INFO] Step 3: AdditionalFrame(PICC)
+2026-05-08 08:10:17,994 [ERROR] Personalization error at step 3: AuthStep1 response invalid: 9100
+2026-05-08 08:10:17,994 [INFO] RSP [('192.168.88.209', 41628)] status=error
+2026-05-08 08:13:20,766 [INFO] Disconnected: ('192.168.88.209', 41628)
+2026-05-08 13:49:03,712 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-05-08 13:49:03,714 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-05-08 13:49:11,920 [INFO] Connected: ('192.168.88.209', 42764)  [no client cert]
+2026-05-08 13:49:37,679 [INFO] REQ [('192.168.88.209', 42764)] cmd=perso_start
+2026-05-08 13:49:37,680 [INFO] PersonalizationSession uid=04A3A16A60209000 derived_key=FEC2451B4CC1CBF16944F4C46E45EAE7
+2026-05-08 13:49:37,681 [INFO] Step 1: SelectApp(000000)
+2026-05-08 13:49:37,681 [INFO] Perso started: uid=04A3A16A60209000 sid=4af5574d first_apdu=905A000003000000
+2026-05-08 13:49:37,682 [INFO] RSP [('192.168.88.209', 42764)] status=ok
+2026-05-08 13:49:38,424 [INFO] REQ [('192.168.88.209', 42764)] cmd=perso_step
+2026-05-08 13:49:38,425 [INFO] Step 2: AuthEV2First(PICC,key=0)
+2026-05-08 13:49:39,786 [INFO] RSP [('192.168.88.209', 42764)] status=ok
+2026-05-08 13:49:40,087 [INFO] REQ [('192.168.88.209', 42764)] cmd=perso_step
+2026-05-08 13:49:40,088 [INFO] Step 3: AdditionalFrame(PICC)
+2026-05-08 13:49:40,088 [ERROR] Personalization error at step 3: AuthStep1 response invalid: 9100
+2026-05-08 13:49:40,088 [INFO] RSP [('192.168.88.209', 42764)] status=error
+2026-05-08 13:51:51,185 [INFO] Disconnected: ('192.168.88.209', 42764)
+2026-05-08 14:36:38,229 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-05-08 14:36:38,230 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-05-08 14:36:44,732 [INFO] Connected: ('192.168.88.209', 43050)  [no client cert]
+2026-05-08 14:37:04,125 [INFO] REQ [('192.168.88.209', 43050)] cmd=perso_start
+2026-05-08 14:37:04,126 [INFO] PersonalizationSession uid=04A3A16A60209000 derived_key=FEC2451B4CC1CBF16944F4C46E45EAE7
+2026-05-08 14:37:04,127 [INFO] Step 1: SelectApp(000000)
+2026-05-08 14:37:04,128 [INFO] Perso started: uid=04A3A16A60209000 sid=b4356f17 first_apdu=905A000003000000
+2026-05-08 14:37:04,129 [INFO] RSP [('192.168.88.209', 43050)] status=ok
+2026-05-08 14:37:04,582 [INFO] REQ [('192.168.88.209', 43050)] cmd=perso_start
+2026-05-08 14:37:04,582 [INFO] PersonalizationSession uid=04A3A16A60209000 derived_key=FEC2451B4CC1CBF16944F4C46E45EAE7
+2026-05-08 14:37:04,582 [INFO] Step 1: SelectApp(000000)
+2026-05-08 14:37:04,583 [INFO] Perso started: uid=04A3A16A60209000 sid=6b00f6cb first_apdu=905A000003000000
+2026-05-08 14:37:04,583 [INFO] RSP [('192.168.88.209', 43050)] status=ok
+2026-05-08 14:37:33,525 [INFO] Disconnected: ('192.168.88.209', 43050)
+2026-05-11 09:48:14,623 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-05-11 09:48:14,626 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-05-11 09:48:21,778 [INFO] Connected: ('192.168.88.208', 36982)  [no client cert]
+2026-05-11 09:48:45,751 [INFO] REQ [('192.168.88.208', 36982)] cmd=perso_start
+2026-05-11 09:48:45,753 [INFO] Perso session uid=04A3A16A60209000 derived=FEC2451B4CC1CBF16944F4C46E45EAE7
+2026-05-11 09:48:45,754 [INFO]   Step 1: SelectApp(000000)
+2026-05-11 09:48:45,754 [INFO] perso_start: uid=04A3A16A60209000 sid=958830e1 apdu=905A00000300000000
+2026-05-11 09:48:45,754 [INFO] RSP [('192.168.88.208', 36982)] status=ok
+2026-05-11 09:48:46,207 [INFO] REQ [('192.168.88.208', 36982)] cmd=perso_start
+2026-05-11 09:48:46,208 [INFO] Perso session uid=04A3A16A60209000 derived=FEC2451B4CC1CBF16944F4C46E45EAE7
+2026-05-11 09:48:46,208 [INFO]   Step 1: SelectApp(000000)
+2026-05-11 09:48:46,208 [INFO] perso_start: uid=04A3A16A60209000 sid=e3cb0f23 apdu=905A00000300000000
+2026-05-11 09:48:46,209 [INFO] RSP [('192.168.88.208', 36982)] status=ok
+2026-05-11 09:48:48,432 [INFO] REQ [('192.168.88.208', 36982)] cmd=perso_step
+2026-05-11 09:48:48,433 [INFO]   Step 2: AuthEV2First(PICC,key=0)
+2026-05-11 09:48:48,433 [INFO] RSP [('192.168.88.208', 36982)] status=ok
+2026-05-11 09:48:49,191 [INFO] REQ [('192.168.88.208', 36982)] cmd=perso_step
+2026-05-11 09:48:49,192 [INFO]   Step 3: AdditionalFrame(PICC)
+2026-05-11 09:48:49,192 [ERROR] Personalization error step 3: AuthEV2First(PICC): SW=9100, expected=91AF
+2026-05-11 09:48:49,193 [INFO] RSP [('192.168.88.208', 36982)] status=error
+2026-05-11 09:54:12,510 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-05-11 09:54:12,512 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-05-11 09:55:28,247 [INFO] Connected: ('192.168.88.208', 37028)  [no client cert]
+2026-05-11 09:55:47,846 [INFO] REQ [('192.168.88.208', 37028)] cmd=perso_start
+2026-05-11 09:55:47,847 [INFO] Perso session uid=04A3A16A60209000 derived=FEC2451B4CC1CBF16944F4C46E45EAE7
+2026-05-11 09:55:47,847 [INFO]   Step 1: SelectApp(000000)
+2026-05-11 09:55:47,847 [INFO] perso_start: uid=04A3A16A60209000 sid=ac0fcaba apdu=905A000003000000
+2026-05-11 09:55:47,847 [INFO] RSP [('192.168.88.208', 37028)] status=ok
+2026-05-11 09:55:48,346 [INFO] REQ [('192.168.88.208', 37028)] cmd=perso_start
+2026-05-11 09:55:48,347 [INFO] Perso session uid=04A3A16A60209000 derived=FEC2451B4CC1CBF16944F4C46E45EAE7
+2026-05-11 09:55:48,347 [INFO]   Step 1: SelectApp(000000)
+2026-05-11 09:55:48,347 [INFO] perso_start: uid=04A3A16A60209000 sid=366f3b55 apdu=905A000003000000
+2026-05-11 09:55:48,348 [INFO] RSP [('192.168.88.208', 37028)] status=ok
+2026-05-11 09:57:05,103 [INFO] Disconnected: ('192.168.88.208', 37028)
+2026-05-11 12:56:07,202 [INFO] TLS mode: SERVER-ONLY (client cert optional)
+2026-05-11 12:56:07,204 [INFO] HSM Server listening on 0.0.0.0:7443 (TLS)
+2026-05-11 12:56:40,625 [INFO] Connected: ('192.168.88.208', 37816)  [no client cert]
+2026-05-11 12:57:01,214 [INFO] REQ [('192.168.88.208', 37816)] cmd=perso_start
+2026-05-11 12:57:01,215 [INFO] Perso uid=04A3A16A60209000 derived=FEC2451B4CC1CBF16944F4C46E45EAE7
+2026-05-11 12:57:01,215 [INFO]   Step 1: CreateApplication(MON)
+2026-05-11 12:57:01,216 [INFO] perso_start uid=04A3A16A60209000 sid=6520befa apdu=90CA0000054D4F4E0F81
+2026-05-11 12:57:01,216 [INFO] RSP [('192.168.88.208', 37816)] status=ok
+2026-05-11 12:57:01,763 [INFO] REQ [('192.168.88.208', 37816)] cmd=perso_start
+2026-05-11 12:57:01,764 [INFO] Perso uid=04A3A16A60209000 derived=FEC2451B4CC1CBF16944F4C46E45EAE7
+2026-05-11 12:57:01,764 [INFO]   Step 1: CreateApplication(MON)
+2026-05-11 12:57:01,765 [INFO] perso_start uid=04A3A16A60209000 sid=1204253e apdu=90CA0000054D4F4E0F81
+2026-05-11 12:57:01,765 [INFO] RSP [('192.168.88.208', 37816)] status=ok
+2026-05-11 12:57:02,116 [INFO] REQ [('192.168.88.208', 37816)] cmd=perso_start
+2026-05-11 12:57:02,117 [INFO] Perso uid=04A3A16A60209000 derived=FEC2451B4CC1CBF16944F4C46E45EAE7
+2026-05-11 12:57:02,117 [INFO]   Step 1: CreateApplication(MON)
+2026-05-11 12:57:02,118 [INFO] perso_start uid=04A3A16A60209000 sid=ce787b71 apdu=90CA0000054D4F4E0F81
+2026-05-11 12:57:02,118 [INFO] RSP [('192.168.88.208', 37816)] status=ok
+2026-05-11 12:57:44,174 [INFO] Disconnected: ('192.168.88.208', 37816)
